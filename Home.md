@@ -6,5 +6,5 @@ Hola Mundo!
 
 ### Para mayor informacion 
 
-Contacteme aqui!
+[Escribame aqui!](Conacto)
 
